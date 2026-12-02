@@ -37,13 +37,13 @@ export const site = {
   location: "Umudike, Abia State, Nigeria",
   email: "chimzyprime@gmail.com",
   intro:
-    "A multidisciplinary creative and technical builder working across brand identity, campaign design and frontend development.",
+    "Brand designer and full-stack developer. Brand identity, campaign graphics and websites.",
   /** Hero copy, as written in the creative brief. */
   hero: {
     headline: "I build brands and digital experiences.",
     title: "Brand Designer × Full-Stack Developer",
     description:
-      "I combine thoughtful brand design with technology to create distinctive identities and meaningful digital experiences.",
+      "Logos, brand systems and campaign graphics, plus the websites to launch them on.",
   },
   socials: [
     { label: "X", handle: "@chimzyprime", href: "https://x.com/chimzyprime" },
@@ -71,7 +71,7 @@ export const services = [
     n: "01",
     title: "Brand identity design",
     description:
-      "Building distinctive and cohesive brand identities that give businesses a recognisable visual presence. From logo design and logo systems to typography, colour systems and brand guidelines, I create visual identities that communicate a brand\u2019s personality and values.",
+      "Logos and the systems around them: typography, colour and guidelines, so a brand looks like itself everywhere it appears.",
     capabilities: [
       "Logo design",
       "Logo systems",
@@ -86,7 +86,7 @@ export const services = [
     n: "02",
     title: "Campaign & community graphics",
     description:
-      "Creating engaging visual content that helps brands, projects and online communities communicate, promote and connect with their audiences. From campaign creatives to event materials and social media assets, I design visuals that bring ideas and campaigns to life.",
+      "Graphics that announce and promote: campaign visuals, event materials and social media assets for brands, projects and online communities.",
     capabilities: [
       "Campaign graphics",
       "Community graphics",
@@ -101,7 +101,7 @@ export const services = [
     n: "03",
     title: "Full-stack development",
     description:
-      "Building responsive, functional and accessible websites and web applications. I work across frontend and backend development to turn ideas and existing designs into practical digital experiences.",
+      "Responsive, accessible websites and web applications. I work on both the frontend and the backend, and can build from an existing design.",
     capabilities: [
       "Website development",
       "Web application development",
@@ -126,7 +126,7 @@ export interface Tool {
 export const tools: { group: string; blurb: string; items: readonly Tool[] }[] = [
   {
     group: "Brand & graphic design",
-    blurb: "The software behind identities, campaign graphics and print.",
+    blurb: "What I use for identities, campaign graphics and print.",
     items: [
       { name: "Adobe Illustrator", kind: "Vector graphics", icon: "PenTool" },
       { name: "Adobe Photoshop", kind: "Image editing", icon: "ImageIcon" },
@@ -135,7 +135,7 @@ export const tools: { group: string; blurb: string; items: readonly Tool[] }[] =
   },
   {
     group: "Full-stack development",
-    blurb: "Languages, frameworks and platforms I build websites with.",
+    blurb: "What I build websites with.",
     items: [
       { name: "HTML", kind: "Language", icon: "html" },
       { name: "CSS", kind: "Language", icon: "css" },
@@ -152,33 +152,33 @@ export const tools: { group: string; blurb: string; items: readonly Tool[] }[] =
 ];
 
 export const about = {
-  heading: "The mind behind the work.",
+  heading: "Designer and developer.",
   intro:
-    "I'm Nwachukwu Clinton Chimaroke, a Brand Designer and Full-Stack Developer combining creative thinking, visual design, and technology to build distinctive brands and meaningful digital experiences.",
+    "I'm Nwachukwu Clinton Chimaroke, a brand designer and full-stack developer. I design logos and brand systems, and I code the websites and apps that go with them.",
   paragraph:
-    "I approach every project by understanding the problem first, developing a clear creative direction, and bringing that vision to life through thoughtful design and purposeful technology.",
+    "I start by working out what the project has to do and who it is for. Then I settle on a direction, design it and build it.",
   title: "Brand Designer × Full-Stack Developer",
   location: "Based in Nigeria · Working Worldwide",
   principles: [
     {
       n: "01",
       title: "Understand",
-      body: "Every meaningful project begins with understanding the problem, the audience, and the purpose behind the work.",
+      body: "Every project starts with the problem: who it is for and what it has to do.",
     },
     {
       n: "02",
       title: "Think",
-      body: "Developing a clear direction that connects creative strategy, visual identity, and user experience.",
+      body: "I settle on one clear direction before anything is drawn or coded.",
     },
     {
       n: "03",
       title: "Design",
-      body: "Creating thoughtful visual systems and digital experiences with attention to detail, consistency, and usability.",
+      body: "I build the visual system: type, colour, layout and the rules that keep it consistent.",
     },
     {
       n: "04",
       title: "Build",
-      body: "Turning ideas and designs into functional, responsive digital experiences through development.",
+      body: "I turn the design into a working, responsive site.",
     },
   ],
 } as const;

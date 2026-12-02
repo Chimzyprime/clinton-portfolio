@@ -59,7 +59,7 @@ export function Contact() {
           </motion.h2>
 
           <motion.p variants={rise} className="mt-8 max-w-xl text-lg text-muted lg:mt-10">
-            Have a project in mind, a collaboration opportunity, or simply want to talk? I&rsquo;d love to hear from you.
+            Got a project in mind or want to work together? Tell me about it.
           </motion.p>
 
           <motion.div variants={rise} className="mt-10 lg:mt-12">

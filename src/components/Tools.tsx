@@ -19,7 +19,7 @@ export function Tools() {
               Tools &amp; technologies
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-lg text-muted">
-              The design software and web technologies I work with, grouped by discipline.
+              The software and technologies I use, split by discipline.
             </p>
           </motion.div>
 

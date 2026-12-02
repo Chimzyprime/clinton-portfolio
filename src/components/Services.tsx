@@ -19,8 +19,7 @@ export function Services() {
               Services
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-lg text-muted">
-              Brand identity, campaign graphics and full-stack development: designed and built
-              by one person, from first idea to finished site.
+              Brand identity, campaign graphics and web development, handled by one person from logo to launch.
             </p>
           </motion.div>
 

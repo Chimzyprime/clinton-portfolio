@@ -212,6 +212,7 @@ export interface WebBuild {
 
 export const webBuilds: WebBuild[] = [
   { title: "ThemisX", tagline: "Brand & front-end · Zenith Bank Zecathon 6.0", placeholder: false },
+  { title: "VALORA", tagline: "Fashion e-commerce · Next.js", href: "https://valora-site-gamma.vercel.app", image: { src: "/work/valora.webp", alt: "VALORA homepage: two moving columns of fashion photography beside the headline Wear your perspective", width: 1440, height: 900 } },
   { title: "Your brand studio site", tagline: "Placeholder · Next.js", placeholder: true, mock: { accent: "#e2574c", bg: "#141413", ink: "#f2f0eb", url: "yourstudio.com" } },
   { title: "Your fintech product", tagline: "Placeholder · Next.js", placeholder: true, mock: { accent: "#3b82f6", bg: "#0e1424", ink: "#e8eefc", url: "yourfintech.io" } },
   { title: "Your creative agency", tagline: "Placeholder · Next.js", placeholder: true, mock: { accent: "#c8f169", bg: "#10130d", ink: "#eef5dc", url: "youragency.co" } },

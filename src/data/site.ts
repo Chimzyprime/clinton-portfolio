@@ -234,6 +234,10 @@ export interface BrandSystem {
   title: string;
   year?: string;
   summary: string;
+  /** Label under the title. Defaults to "Brand identity". */
+  kind?: string;
+  /** True when the case study is a hand-built page at src/app/work/<slug>. */
+  custom?: boolean;
   /** Hero image for the card and case study. Placeholder art shows until set. */
   image?: WorkImage;
 }
@@ -242,6 +246,7 @@ export interface BrandSystem {
 export const brandSystems: BrandSystem[] = [
   { slug: "kaidivox", title: "KAIDIVOX Technologies", year: "2026", summary: "Logo system and brand pack for a technology company, from monogram exploration to a full identity kit." },
   { slug: "talorify", title: "Talorify", year: "2026", summary: "Logo and two-colour identity for a Chrome extension that helps job seekers get past ATS filters." },
+  { slug: "abia-fashion-week", title: "Abia Fashion Week 2026", year: "2026", kind: "Event design", custom: true, summary: "The flyer, designer announcement and countdown series for the Street Edition, plus footage from the day.", image: { src: "/work/abia/flyer.webp", alt: "Abia Fashion Week 2026 Street Edition flyer: two models in jackets, gold title, ticket 2K, 4th December 2026", width: 1080, height: 1350 } },
 ];
 
 export const designCategories = ["Social Media", "Web3", "Pitch Decks", "Thumbnails", "Events", "Abia Web3 Network"] as const;
@@ -263,7 +268,7 @@ export const designs: DesignPiece[] = [
   { title: "Lucky Sheep banner", category: "Web3" },
   { title: "APEX Foundation banner", category: "Web3" },
   { title: "FOMO Life pitch-deck visuals", category: "Pitch Decks" },
-  { title: "Abia Fashion Week flyer", category: "Events" },
+  { title: "Abia Fashion Week flyer", category: "Events", image: { src: "/work/abia/flyer.webp", alt: "Abia Fashion Week 2026 Street Edition flyer", width: 1080, height: 1350 } },
   { title: "Abia Web3 Network LinkedIn graphics", category: "Abia Web3 Network" },
   { title: "Lucky Sheep profile picture", category: "Web3" },
   { title: "FOMO Life campaign graphics", category: "Social Media" },

@@ -16,7 +16,7 @@ const HUE: Record<string, number> = {
  */
 export function DesignArt({ piece, sizes, label }: { piece: DesignPiece; sizes: string; label?: string }) {
   if (piece.image) {
-    return <Image src={piece.image.src} alt={piece.image.alt} fill sizes={sizes} className="object-cover" />;
+    return <Image src={piece.image.src} alt={piece.image.alt} fill sizes={sizes} className="object-cover object-top" />;
   }
   const h = HUE[piece.category] ?? 8;
   return (

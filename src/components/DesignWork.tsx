@@ -32,7 +32,7 @@ export function DesignWork() {
                   <DesignArt
                     piece={{ title: b.title, category: "Web3", image: b.image }}
                     sizes="(min-width: 640px) 45vw, 92vw"
-                    label="Brand identity"
+                    label={b.kind ?? "Brand identity"}
                   />
                   <span className="absolute left-4 top-4 font-mono text-[10px] uppercase tracking-widest text-white/60">
                     {String(i + 1).padStart(2, "0")}
@@ -41,7 +41,7 @@ export function DesignWork() {
                 <div className="mt-5 flex items-start justify-between gap-4">
                   <div>
                     <h3 className="text-xl font-semibold tracking-tight">{b.title}</h3>
-                    <p className="label mt-1">Brand identity{b.year ? ` · ${b.year}` : ""}</p>
+                    <p className="label mt-1">{b.kind ?? "Brand identity"}{b.year ? ` · ${b.year}` : ""}</p>
                   </div>
                   <ArrowUpRight size={20} aria-hidden="true" className="mt-1 shrink-0 text-muted transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-highlight" />
                 </div>

@@ -6,7 +6,7 @@ import { brandSystems } from "@/data/site";
 import { DesignArt } from "@/components/DesignArt";
 
 export function generateStaticParams() {
-  return brandSystems.map((b) => ({ slug: b.slug }));
+  return brandSystems.filter((b) => !b.custom).map((b) => ({ slug: b.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {

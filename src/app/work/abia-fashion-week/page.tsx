@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { brandSystems } from "@/data/site";
+import { AutoVideo } from "@/components/AutoVideo";
 
 export const metadata: Metadata = {
   title: "Abia Fashion Week 2026",
@@ -56,16 +57,7 @@ export default function AbiaFashionWeek() {
           <figcaption className="label mt-3">Main flyer</figcaption>
         </figure>
         <figure>
-          <video
-            className="aspect-[9/16] w-full rounded-2xl border border-line bg-surface object-cover md:max-h-[80vh]"
-            controls
-            playsInline
-            preload="none"
-            poster="/work/abia/runway-poster.webp"
-            aria-label="Footage from the Abia Fashion Week runway on the day"
-          >
-            <source src="/work/abia/runway.mp4" type="video/mp4" />
-          </video>
+          <AutoVideo src="/work/abia/runway.mp4" poster="/work/abia/runway-poster.webp" label="Footage from the Abia Fashion Week runway on the day" />
           <figcaption className="label mt-3">On the day: runway footage</figcaption>
         </figure>
       </section>

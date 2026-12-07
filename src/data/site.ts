@@ -215,6 +215,7 @@ export interface WebBuild {
 export const webBuilds: WebBuild[] = [
   { title: "ThemisX", tagline: "Brand & front-end · Zenith Bank Zecathon 6.0", placeholder: false },
   { title: "VALORA", tagline: "Fashion e-commerce · Next.js", href: "https://valora-site-gamma.vercel.app", image: { src: "/work/valora.webp", alt: "VALORA homepage: two moving columns of fashion photography beside the headline Wear your perspective", width: 1440, height: 900 }, mobileImage: { src: "/work/valora-mobile.webp", width: 780, height: 976 } },
+  { title: "Creatix Labs", tagline: "Concept Web3 studio site · Next.js", href: "https://creatix-studio-creative-chimzy.vercel.app", image: { src: "/work/creatix.webp", alt: "Creatix Labs homepage with the headline Web3 brands that make sense on first click", width: 1440, height: 900 }, mobileImage: { src: "/work/creatix-mobile.webp", width: 780, height: 976 } },
   { title: "Your brand studio site", tagline: "Placeholder · Next.js", placeholder: true, mock: { accent: "#e2574c", bg: "#141413", ink: "#f2f0eb", url: "yourstudio.com" } },
   { title: "Your fintech product", tagline: "Placeholder · Next.js", placeholder: true, mock: { accent: "#3b82f6", bg: "#0e1424", ink: "#e8eefc", url: "yourfintech.io" } },
   { title: "Your creative agency", tagline: "Placeholder · Next.js", placeholder: true, mock: { accent: "#c8f169", bg: "#10130d", ink: "#eef5dc", url: "youragency.co" } },

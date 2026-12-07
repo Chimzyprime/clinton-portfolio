@@ -33,7 +33,10 @@ function Frame({ b }: { b: WebBuild }) {
         )}
       </div>
       <div className="relative flex-1">
-        <Image src={b.image.src} alt={b.image.alt} fill sizes="(min-width: 768px) 720px, 78vw" className="object-cover object-top" />
+        {b.mobileImage && (
+          <Image src={b.mobileImage.src} alt={b.image.alt} fill sizes="78vw" className="object-cover object-top md:hidden" />
+        )}
+        <Image src={b.image.src} alt={b.mobileImage ? "" : b.image.alt} fill sizes="(min-width: 768px) 720px, 78vw" className={`object-cover object-top ${b.mobileImage ? "hidden md:block" : ""}`} />
       </div>
     </div>
   );
@@ -188,15 +191,27 @@ export function WebBuilds() {
                 aria-label={`${i + 1} of ${n}: ${b.title}`}
                 aria-hidden={Math.abs(o) > 2 ? true : undefined}
               >
-                <button
-                  type="button"
-                  className="wb-hit"
-                  tabIndex={isActive ? 0 : -1}
-                  onClick={() => setActive(i)}
-                  aria-label={`${isActive ? "Current: " : "Show "}${b.title}${host ? `, ${host}` : ""}`}
-                >
-                  <Frame b={b} />
-                </button>
+                {isActive && b.href ? (
+                  <a
+                    href={b.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="wb-hit"
+                    aria-label={`Open ${b.title}, ${host} (opens in a new tab)`}
+                  >
+                    <Frame b={b} />
+                  </a>
+                ) : (
+                  <button
+                    type="button"
+                    className="wb-hit"
+                    tabIndex={isActive ? 0 : -1}
+                    onClick={() => setActive(i)}
+                    aria-label={`${isActive ? "Current: " : "Show "}${b.title}${host ? `, ${host}` : ""}`}
+                  >
+                    <Frame b={b} />
+                  </button>
+                )}
               </div>
             );
           })}

@@ -497,6 +497,7 @@
   cursor: default;
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--highlight) 38%, transparent), 0 30px 70px -30px color-mix(in srgb, var(--highlight) 24%, transparent);
 }
+.wb-card[data-active="true"] a.wb-hit { cursor: pointer; }
 @media (hover: hover) {
   .wb-card[data-active="true"] { transition-property: transform, opacity; }
   .webbuilds:hover .wb-card[data-active="true"] {
@@ -505,7 +506,8 @@
 }
 @media (max-width: 767px) {
   .webbuilds { --cw: 78vw; --step: calc(var(--cw) * 1.05); --rot: 0deg; }
-  .wb-card { transform: translateX(calc(var(--o) * var(--step))) scale(calc(1 - var(--a) * 0.08)); }
+  .wb-card { aspect-ratio: 4 / 5; transform: translateX(calc(var(--o) * var(--step))) scale(calc(1 - var(--a) * 0.08)); }
+  .wb-stage { height: calc(var(--cw) * 1.25 + 2rem); }
 }
 
 /* ---- Design work (DesignWork.tsx, /work/[slug], /designs) ---- */

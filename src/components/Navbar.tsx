@@ -1,5 +1,6 @@
 "use client";
 
+import { LogoMark } from "@/components/LogoMark";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -130,8 +131,9 @@ export function Navbar() {
           href="/#main"
           aria-label="Chimzy, back to top"
           onClick={close}
-          className="nav-item -ml-2.5 flex h-10 items-center rounded-full px-2.5 font-display text-[1.0625rem] font-bold tracking-[0.08em] text-fg"
+          className="nav-item -ml-2.5 flex h-10 items-center gap-2 rounded-full px-2.5 font-display text-[1.0625rem] font-bold tracking-[0.08em] text-fg"
         >
+          <LogoMark className="h-[18px] w-auto text-[var(--accent)]" />
           CHIMZY
         </Link>
 

@@ -2,7 +2,7 @@
 
 import { ArrowUpRight, Mail } from "lucide-react";
 import { MotionConfig, motion } from "framer-motion";
-import { site } from "@/data/site";
+import { about, site } from "@/data/site";
 import { brandIcons } from "@/data/brandIcons";
 import { rise, stagger, viewport } from "./motion";
 
@@ -74,7 +74,17 @@ export function Contact() {
             </motion.a>
           </motion.div>
 
-          <motion.ul variants={stagger(0.07, 0.1)} className="mt-14 flex flex-wrap gap-3 lg:mt-20">
+          <motion.p variants={rise} className="mt-6 text-sm text-muted">
+            Or write to{" "}
+            <a href={`mailto:${site.email}`} className="link text-fg break-all">
+              {site.email}
+            </a>
+          </motion.p>
+          <motion.p variants={rise} className="label mt-3">
+            {about.location}
+          </motion.p>
+
+          <motion.ul variants={stagger(0.07, 0.1)} className="mt-14 flex flex-wrap gap-3 lg:mt-20" aria-label="Social links">
             {icons.map((i) => (
               <motion.li key={i.label} variants={rise}>
                 <motion.a
@@ -83,7 +93,7 @@ export function Contact() {
                   {...(i.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   whileHover={{ scale: 1.08 }}
                   whileTap={{ scale: 0.94 }}
-                  className="icon-btn h-12 w-12 border border-line-strong"
+                  className="icon-btn h-12 w-12 border border-line-strong transition-colors hover:border-fg focus-visible:border-fg"
                 >
                   {i.icon}
                 </motion.a>

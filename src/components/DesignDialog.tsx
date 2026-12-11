@@ -27,7 +27,7 @@ export function DesignDialog({ piece, onClose }: { piece: DesignPiece | null; on
       {piece && (
         <div className="relative">
           <div className="relative aspect-[4/5] max-h-[78vh] w-full overflow-hidden rounded-xl">
-            <DesignArt piece={piece} sizes="(min-width: 768px) 560px, 92vw" />
+            <DesignArt piece={piece} sizes="(min-width: 768px) 560px, 92vw" fit="contain" />
           </div>
           <p className="mt-3 text-base font-semibold tracking-tight">{piece.title}</p>
           <p className="label mt-1">{piece.category}</p>

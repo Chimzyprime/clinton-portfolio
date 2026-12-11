@@ -14,9 +14,9 @@ const HUE: Record<string, number> = {
  * The picture for a design piece: the real image when set, otherwise soft
  * placeholder art. Fills its parent (give the parent an aspect ratio).
  */
-export function DesignArt({ piece, sizes, label }: { piece: DesignPiece; sizes: string; label?: string }) {
+export function DesignArt({ piece, sizes, label, fit = "cover" }: { piece: DesignPiece; sizes: string; label?: string; fit?: "cover" | "contain" }) {
   if (piece.image) {
-    return <Image src={piece.image.src} alt={piece.image.alt} fill sizes={sizes} className="object-cover object-top" />;
+    return <Image src={piece.image.src} alt={piece.image.alt} fill sizes={sizes} className={fit === "contain" ? "object-contain" : "object-cover object-top"} />;
   }
   const h = HUE[piece.category] ?? 8;
   return (

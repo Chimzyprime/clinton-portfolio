@@ -265,6 +265,9 @@ export interface DesignPiece {
 }
 
 export const designs: DesignPiece[] = [
+  { title: "ESPEES exchange flyer", category: "Web3", image: { src: "/work/flyers/espees-plug.webp", alt: "ESPEES flyer: 'Your ESPEES. Your plug.' A man holding a glowing gold ESPEES coin, with buy and sell tags and a WhatsApp contact", width: 1080, height: 1350 } },
+  { title: "UniPod matriculation photo shoot flyer", category: "Events", image: { src: "/work/flyers/unipod-matriculation.webp", alt: "UniPod Matriculation Photo Shoot 2026 flyer: photo studio with softboxes, camera, graduation cap and scroll, green and gold", width: 1080, height: 1350 } },
+  { title: "Smoked catfish promo flyer", category: "Social Media", image: { src: "/work/flyers/smoked-catfish.webp", alt: "Smoked catfish promo flyer: bowls of smoked catfish, full and small pack prices, order now badge and WhatsApp contact", width: 1080, height: 1350 } },
   { title: "Lucky Sheep banner", category: "Web3" },
   { title: "APEX Foundation banner", category: "Web3" },
   { title: "FOMO Life pitch-deck visuals", category: "Pitch Decks" },

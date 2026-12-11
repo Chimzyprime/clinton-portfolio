@@ -278,9 +278,6 @@ export const designs: DesignPiece[] = [
   { title: "Hustle campaign: April Fools", category: "Social Media", image: { src: "/work/designs/hustle-april-fools.webp", alt: "Hustle April Fools poster, before and after: a messy kitchen with grumpy groceries beside a tidy home delivery", width: 736, height: 920 } },
   { title: "Web3 role banners: R.E.N.E and BotJayBlast", category: "Web3", image: { src: "/work/designs/role-banners.webp", alt: "Two Web3 community role banners with character art, one orange for R.E.N.E and one blue for BotJayBlast", width: 736, height: 1104 } },
   { title: "Abia Web3 Network Independence post", category: "Abia Web3 Network", image: { src: "/work/designs/abia-web3-independence.webp", alt: "Abia Web3 Network post for Nigeria 66th Independence Anniversary: a smiling woman in a green and white headwrap above the National Theatre", width: 736, height: 981 } },
-  { title: "Lucky Sheep banner", category: "Web3" },
-  { title: "FOMO Life pitch-deck visuals", category: "Pitch Decks" },
   { title: "Abia Fashion Week flyer", category: "Events", image: { src: "/work/abia/flyer.webp", alt: "Abia Fashion Week 2026 Street Edition flyer", width: 1080, height: 1350 } },
-  { title: "Lucky Sheep profile picture", category: "Web3" },
   { title: "Community meetup flyer", category: "Events" },
 ];
